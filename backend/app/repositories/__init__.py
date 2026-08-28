@@ -1,0 +1,4 @@
+from app.repositories.resume_repository import ResumeRepository
+from app.repositories.session_repository import SessionRepository
+from app.repositories.question_repository import QuestionRepository
+from app.repositories.answer_repository import AnswerRepository
